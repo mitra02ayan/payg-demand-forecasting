@@ -89,13 +89,15 @@ def gbm_forecast(
     drop_stockout_targets: bool = False,
     em_iters: int = 0,
     horizon: int = HORIZON,
+    at: list[int] | None = None,
 ) -> tuple[np.ndarray, HistGradientBoostingRegressor]:
     """Train on rows whose target week is at or before the origin; refit every REFIT_EVERY origins.
 
     em_iters > 0 treats sales in stockout weeks as censored: fit, replace those targets with the expected
     demand given that demand was at least the units sold (under the model's own mean), and refit.
+    `at` overrides the forecast origins (default: the test origins); they must be in the bank.
     """
-    test = origins(panel.n_weeks)
+    test = origins(panel.n_weeks) if at is None else at
     train_keys = [k for k in bank if (k[0] - TRAIN_START) % TRAIN_STEP == 0]
     out = np.zeros((len(test), horizon, panel.sales.shape[1]))
     model = None
