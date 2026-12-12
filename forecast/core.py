@@ -149,3 +149,14 @@ def bootstrap_wape_diff(
     diffs = (s[:, 0] - s[:, 1]) / s[:, 2]
     lo, hi = np.percentile(diffs, [2.5, 97.5])
     return float(point), float(lo), float(hi)
+
+
+def bootstrap_bias(df: pd.DataFrame, a: str, target: str = "demand", n_boot: int = 1000, seed: int = 7):
+    """Bias of method a with a 95% interval, resampling shops."""
+    g = df.groupby("shop_id")[[a, target]].sum().to_numpy()
+    rng = np.random.default_rng(seed)
+    idx = rng.integers(0, len(g), size=(n_boot, len(g)))
+    s = g[idx].sum(axis=1)
+    b = s[:, 0] / s[:, 1] - 1
+    lo, hi = np.percentile(b, [2.5, 97.5])
+    return float(g[:, 0].sum() / g[:, 1].sum() - 1), float(lo), float(hi)
