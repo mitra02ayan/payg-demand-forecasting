@@ -13,3 +13,19 @@ def tables() -> dict[str, pd.DataFrame]:
 def panel(tables) -> pd.DataFrame:
     keys = ["shop_id", "product_id", "week_start"]
     return tables["sales"].merge(tables["truth"], on=keys).sort_values(keys).reset_index(drop=True)
+
+
+@pytest.fixture(scope="session")
+def explore_report():
+    """Run the exploration on the simulated data in data/raw (built by `make simulate`)."""
+    import os
+
+    from analysis.common import RAW
+
+    if not (RAW / "sales.parquet").exists():
+        if os.environ.get("REQUIRE_DATA"):
+            pytest.fail("data/raw is missing: run `make simulate`")
+        pytest.skip("data/raw is missing: run `make simulate`")
+    from analysis.explore import run
+
+    return run()

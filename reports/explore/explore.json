@@ -1,0 +1,110 @@
+{
+  "volume": {
+    "series": 1200,
+    "top20_share_of_units": 0.4740218859994397,
+    "share_below_1_per_week": 0.4091666666666667
+  },
+  "intermittency": {
+    "overall": {
+      "smooth": 0.37083333333333335,
+      "erratic": 0.0,
+      "intermittent": 0.6291666666666667,
+      "lumpy": 0.0
+    },
+    "by_product": {
+      "P1": {
+        "smooth": 0.875,
+        "erratic": 0,
+        "intermittent": 0.125,
+        "lumpy": 0
+      },
+      "P2": {
+        "smooth": 0.6,
+        "erratic": 0,
+        "intermittent": 0.4,
+        "lumpy": 0
+      },
+      "P3": {
+        "smooth": 0.095,
+        "erratic": 0,
+        "intermittent": 0.905,
+        "lumpy": 0
+      },
+      "P4": {
+        "smooth": 0.005,
+        "erratic": 0,
+        "intermittent": 0.995,
+        "lumpy": 0
+      },
+      "P5": {
+        "smooth": 0.64,
+        "erratic": 0,
+        "intermittent": 0.36,
+        "lumpy": 0
+      },
+      "P6": {
+        "smooth": 0.01,
+        "erratic": 0,
+        "intermittent": 0.99,
+        "lumpy": 0
+      }
+    }
+  },
+  "censoring": {
+    "lost_share": 0.11122515206858558,
+    "lost_share_normal_weeks": 0.10443779365385854,
+    "lost_share_promo_weeks": 0.21398294762484774,
+    "stockout_week_share": 0.17212589433452188,
+    "flagged_weeks_with_lost_demand": 0.5091899942456758,
+    "lost_demand_in_flagged_weeks": 0.25646469216580237,
+    "by_product": {
+      "P1": {
+        "normal": 0.08826899176635078,
+        "promo": 0.19569222049029333
+      },
+      "P2": {
+        "normal": 0.10014617560138549,
+        "promo": 0.20188307422815852
+      },
+      "P3": {
+        "normal": 0.1121275955461932,
+        "promo": 0.217058501913614
+      },
+      "P4": {
+        "normal": 0.11640551917680075,
+        "promo": 0.19095477386934673
+      },
+      "P5": {
+        "normal": 0.12663188835632763,
+        "promo": 0.2660016625103907
+      },
+      "P6": {
+        "normal": 0.09382585751978892,
+        "promo": 0.17549407114624507
+      }
+    }
+  },
+  "moving_average": {
+    "window": 8,
+    "bias_from_sales": -0.12217468811338228,
+    "bias_from_demand": -0.012008859571213226
+  },
+  "seasonal_lift": {
+    "Coastland": {
+      "demand_lift": 0.359978150559892,
+      "sales_lift": 0.328063520637778
+    },
+    "Lakeland": {
+      "demand_lift": 0.32455193831091944,
+      "sales_lift": 0.2739426136197787
+    },
+    "Northland": {
+      "demand_lift": 0.19420641755015033,
+      "sales_lift": 0.17340976739058522
+    }
+  },
+  "new_shops": {
+    "late_openers": 30,
+    "first_4_weeks_vs_mature": 0.21020375081051423
+  }
+}
