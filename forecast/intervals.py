@@ -7,7 +7,7 @@ import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import nbinom, poisson
 
-MAX_K = 1e4  # a negative binomial this tight is effectively Poisson
+MAX_K = 50.0  # above this a negative binomial is practically Poisson; capping keeps the fit stable
 
 
 def nb_params(mu: np.ndarray, k: float) -> tuple[float, np.ndarray]:
@@ -30,7 +30,8 @@ def fit_nb(mu: np.ndarray, y: np.ndarray, censored: np.ndarray | None = None) ->
         return -float(np.sum(ll))
 
     res = minimize(nll, x0=np.array([0.0, np.log(3.0)]), method="L-BFGS-B",
-                   bounds=[(np.log(0.5), np.log(2.0)), (np.log(0.2), np.log(MAX_K))])
+                   bounds=[(np.log(0.5), np.log(2.0)), (np.log(0.2), np.log(MAX_K))],
+                   options={"ftol": 1e-14, "gtol": 1e-9, "maxiter": 500})
     m, k = np.exp(res.x)
     return float(m), float(k)
 

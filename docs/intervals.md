@@ -49,7 +49,7 @@ week's demand. This step turns the censored boosting model's mean into a full di
 | Home system L | 0.97 / 8.6 | 1.11 / 2.2 | 1.11 / 2.2 |
 | TV | 0.95 / 10.1 | 1.07 / 1.7 | 1.07 / 1.7 |
 | Smartphone | 0.97 / 6.2 | 1.11 / 2.6 | 1.12 / 2.5 |
-| Radio | 0.92 / 96.9 | 1.02 / 2.8 | 1.02 / 2.5 |
+| Radio | 0.93 / 50+ | 1.02 / 2.8 | 1.02 / 2.5 |
 
 ## Area level
 

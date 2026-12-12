@@ -74,7 +74,12 @@ with tab1:
                 help="Censored boosting mean with the censored negative binomial fit")
     c[3].metric("Weeks inside the 80% interval", f"{iv['central80']:.1%}")
     st.subheader("Model scoreboard (last 52 weeks, against true demand)")
+    from analysis.models import LABELS
+
     board = pd.DataFrame(m).T[["wape", "bias", "area_wape"]].sort_values("wape")
+    board.index = [LABELS.get(i, i) for i in board.index]
+    board.columns = ["WAPE", "Bias", "WAPE, area level"]
+    board = board.round(3).replace(-0.0, 0.0)
     st.dataframe(board.style.format("{:.1%}"), width="stretch")
     left, right = st.columns(2)
     left.image(str(REPORTS / "models" / "accuracy_vs_bias.png"))

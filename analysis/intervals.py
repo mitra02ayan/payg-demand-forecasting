@@ -199,10 +199,14 @@ def write_doc(r: dict, names: dict) -> None:
         f"{ev[m]['pinball']:.3f} |"
         for m in METHODS
     )
+    def k_text(k: float) -> str:
+        # Above ~50 the distribution is practically Poisson and the likelihood is flat, so the exact value is noise.
+        return f"{k:.1f}" if k < 49.5 else "50+"
+
     prow = "\n".join(
-        f"| {names[p]} | {par['nb_sales'][p]['m']:.2f} / {par['nb_sales'][p]['k']:.1f} | "
-        f"{par['nb_censored'][p]['m']:.2f} / {par['nb_censored'][p]['k']:.1f} | "
-        f"{par['nb_true_demand'][p]['m']:.2f} / {par['nb_true_demand'][p]['k']:.1f} |"
+        f"| {names[p]} | {par['nb_sales'][p]['m']:.2f} / {k_text(par['nb_sales'][p]['k'])} | "
+        f"{par['nb_censored'][p]['m']:.2f} / {k_text(par['nb_censored'][p]['k'])} | "
+        f"{par['nb_true_demand'][p]['m']:.2f} / {k_text(par['nb_true_demand'][p]['k'])} |"
         for p in sorted(par["nb_censored"])
     )
     c, s, po = ev["nb_censored"], ev["nb_sales"], ev["poisson"]
