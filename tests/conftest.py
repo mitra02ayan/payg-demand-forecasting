@@ -29,3 +29,17 @@ def explore_report():
     from analysis.explore import run
 
     return run()
+
+
+@pytest.fixture(scope="session")
+def backtest_panel(explore_report):
+    from forecast.core import build_panel
+
+    return build_panel()
+
+
+@pytest.fixture(scope="session")
+def baseline_report(explore_report):
+    from analysis.baselines import run
+
+    return run()
