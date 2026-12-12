@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "25 4 * * 1"   # weekly rebuild from scratch (Mondays 04:25 UTC) to catch dependency drift
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  forecast:
+    name: Lint, rebuild everything from the simulator, test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Simulate, explore, backtest, train, calibrate, replay
+        run: make all
+
+      - name: Generated write-ups match what is committed
+        run: git diff --exit-code docs/
+
+      - name: All tests (look-ahead checks, methods, every quoted number, dashboard smoke test)
+        env:
+          REQUIRE_DATA: "1"
+        run: pytest
+
+      - name: Publish results to the job summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          r = pathlib.Path("reports")
+          m = r / "models" / "models.json"
+          if m.exists():
+              s = json.loads(m.read_text())["scores"]
+              print("### Backtest, last 52 weeks, against true demand\n")
+              print("| method | WAPE | bias |\n|---|---|---|")
+              for k, v in sorted(s.items(), key=lambda kv: kv[1]["wape"]):
+                  print(f"| {k} | {v['wape']:.1%} | {v['bias']:+.1%} |")
+          i = r / "intervals" / "intervals.json"
+          if i.exists():
+              c = json.loads(i.read_text())["evaluation"]["nb_censored"]
+              print(f"\n**Intervals:** {c['central80']:.1%} inside the 80% interval, bias {c['bias']:+.1%}")
+          d = r / "decisions" / "decisions.json"
+          if d.exists():
+              d = json.loads(d.read_text())
+              print(f"\n**Reorder levels:** lost sales {d['today']['lost_share']:.1%} today vs "
+                    f"{d['same_stock']['forecast_lost_share']:.1%} with forecast quantiles at the same stock")
+          PY
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: reports/
