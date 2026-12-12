@@ -1,0 +1,337 @@
+{
+  "n_series": 1140,
+  "n_new_series": 60,
+  "sweeps": {
+    "current": [
+      {
+        "cover": 1.4,
+        "fill_rate": 0.8197893900258295,
+        "lost_share": 0.1802106099741705,
+        "weeks_with_lost_sales": 0.1388157894736842,
+        "avg_stock_value": 19873548.076923076,
+        "avg_stock_units": 2035.1153846153845,
+        "lost_margin": 81934000.0,
+        "holding_cost": 4133698.0,
+        "total_cost": 86067698.0
+      },
+      {
+        "cover": 1.7,
+        "fill_rate": 0.8859195973243261,
+        "lost_share": 0.11408040267567389,
+        "weeks_with_lost_sales": 0.0912280701754386,
+        "avg_stock_value": 27040971.153846152,
+        "avg_stock_units": 2834.153846153846,
+        "lost_margin": 53189000.0,
+        "holding_cost": 5624522.0,
+        "total_cost": 58813522.0
+      },
+      {
+        "cover": 2.0,
+        "fill_rate": 0.9082389562222664,
+        "lost_share": 0.09176104377773363,
+        "weeks_with_lost_sales": 0.07737854251012145,
+        "avg_stock_value": 30474009.615384616,
+        "avg_stock_units": 3291.3846153846152,
+        "lost_margin": 44674500.0,
+        "holding_cost": 6338594.0,
+        "total_cost": 51013094.0
+      },
+      {
+        "cover": 2.4,
+        "fill_rate": 0.9526624279753626,
+        "lost_share": 0.04733757202463739,
+        "weeks_with_lost_sales": 0.04046896086369771,
+        "avg_stock_value": 43357259.615384616,
+        "avg_stock_units": 4700.384615384615,
+        "lost_margin": 23366500.0,
+        "holding_cost": 9018310.0,
+        "total_cost": 32384810.0
+      },
+      {
+        "cover": 2.8,
+        "fill_rate": 0.968623749917213,
+        "lost_share": 0.03137625008278694,
+        "weeks_with_lost_sales": 0.02783400809716599,
+        "avg_stock_value": 52422182.692307696,
+        "avg_stock_units": 5744.115384615385,
+        "lost_margin": 15957500.0,
+        "holding_cost": 10903814.0,
+        "total_cost": 26861314.0
+      },
+      {
+        "cover": 3.3,
+        "fill_rate": 0.9822256440823895,
+        "lost_share": 0.017774355917610438,
+        "weeks_with_lost_sales": 0.016228070175438595,
+        "avg_stock_value": 65662134.615384616,
+        "avg_stock_units": 7227.75,
+        "lost_margin": 9223500.0,
+        "holding_cost": 13657724.0,
+        "total_cost": 22881224.0
+      },
+      {
+        "cover": 4.0,
+        "fill_rate": 0.9913570435128154,
+        "lost_share": 0.008642956487184581,
+        "weeks_with_lost_sales": 0.008417678812415655,
+        "avg_stock_value": 84522980.76923077,
+        "avg_stock_units": 9323.326923076924,
+        "lost_margin": 4546000.0,
+        "holding_cost": 17580780.0,
+        "total_cost": 22126780.0
+      },
+      {
+        "cover": 5.0,
+        "fill_rate": 0.9959517186568647,
+        "lost_share": 0.0040482813431353066,
+        "weeks_with_lost_sales": 0.004335357624831309,
+        "avg_stock_value": 110120326.92307693,
+        "avg_stock_units": 12204.134615384615,
+        "lost_margin": 2150500.0,
+        "holding_cost": 22905028.0,
+        "total_cost": 25055528.0
+      }
+    ],
+    "forecast_censored": [
+      {
+        "tau": 0.5,
+        "fill_rate": 0.5631581561692828,
+        "lost_share": 0.4368418438307173,
+        "weeks_with_lost_sales": 0.3703947368421053,
+        "avg_stock_value": 5583759.615384615,
+        "avg_stock_units": 602.4038461538462,
+        "lost_margin": 210905500.0,
+        "holding_cost": 1161422.0,
+        "total_cost": 212066922.0
+      },
+      {
+        "tau": 0.6,
+        "fill_rate": 0.6616249420491424,
+        "lost_share": 0.33837505795085765,
+        "weeks_with_lost_sales": 0.2915148448043185,
+        "avg_stock_value": 8230259.615384615,
+        "avg_stock_units": 873.5384615384615,
+        "lost_margin": 161663000.0,
+        "holding_cost": 1711894.0,
+        "total_cost": 163374894.0
+      },
+      {
+        "tau": 0.7,
+        "fill_rate": 0.751539837075303,
+        "lost_share": 0.248460162924697,
+        "weeks_with_lost_sales": 0.21578947368421053,
+        "avg_stock_value": 11796240.384615384,
+        "avg_stock_units": 1253.1923076923076,
+        "lost_margin": 119086500.0,
+        "holding_cost": 2453618.0,
+        "total_cost": 121540118.0
+      },
+      {
+        "tau": 0.8,
+        "fill_rate": 0.8363136631565005,
+        "lost_share": 0.16368633684349956,
+        "weeks_with_lost_sales": 0.1434885290148448,
+        "avg_stock_value": 17183961.53846154,
+        "avg_stock_units": 1817.0,
+        "lost_margin": 78137000.0,
+        "holding_cost": 3574264.0,
+        "total_cost": 81711264.0
+      },
+      {
+        "tau": 0.85,
+        "fill_rate": 0.8766391814027419,
+        "lost_share": 0.1233608185972581,
+        "weeks_with_lost_sales": 0.11056005398110662,
+        "avg_stock_value": 21368442.307692308,
+        "avg_stock_units": 2237.7884615384614,
+        "lost_margin": 58532000.0,
+        "holding_cost": 4444636.0,
+        "total_cost": 62976636.0
+      },
+      {
+        "tau": 0.9,
+        "fill_rate": 0.9161782237234254,
+        "lost_share": 0.08382177627657461,
+        "weeks_with_lost_sales": 0.0766531713900135,
+        "avg_stock_value": 27232019.230769232,
+        "avg_stock_units": 2842.6153846153848,
+        "lost_margin": 39541000.0,
+        "holding_cost": 5664260.0,
+        "total_cost": 45205260.0
+      },
+      {
+        "tau": 0.95,
+        "fill_rate": 0.9572405457315054,
+        "lost_share": 0.042759454268494604,
+        "weeks_with_lost_sales": 0.03972672064777328,
+        "avg_stock_value": 37998403.84615385,
+        "avg_stock_units": 3934.8846153846152,
+        "lost_margin": 19662000.0,
+        "holding_cost": 7903668.0,
+        "total_cost": 27565668.0
+      },
+      {
+        "tau": 0.98,
+        "fill_rate": 0.9815799059540367,
+        "lost_share": 0.018420094045963308,
+        "weeks_with_lost_sales": 0.01700404858299595,
+        "avg_stock_value": 51749759.615384616,
+        "avg_stock_units": 5335.7307692307695,
+        "lost_margin": 8401000.0,
+        "holding_cost": 10763950.0,
+        "total_cost": 19164950.0
+      }
+    ],
+    "forecast_sales": [
+      {
+        "tau": 0.5,
+        "fill_rate": 0.547527981985562,
+        "lost_share": 0.45247201801443804,
+        "weeks_with_lost_sales": 0.3777834008097166,
+        "avg_stock_value": 5391480.769230769,
+        "avg_stock_units": 571.0384615384615,
+        "lost_margin": 215929000.0,
+        "holding_cost": 1121428.0,
+        "total_cost": 217050428.0
+      },
+      {
+        "tau": 0.6,
+        "fill_rate": 0.6320948407179283,
+        "lost_share": 0.3679051592820717,
+        "weeks_with_lost_sales": 0.3104251012145749,
+        "avg_stock_value": 7475769.230769231,
+        "avg_stock_units": 783.75,
+        "lost_margin": 174164500.0,
+        "holding_cost": 1554960.0,
+        "total_cost": 175719460.0
+      },
+      {
+        "tau": 0.7,
+        "fill_rate": 0.7095089078746937,
+        "lost_share": 0.2904910921253063,
+        "weeks_with_lost_sales": 0.24586707152496626,
+        "avg_stock_value": 10017076.923076924,
+        "avg_stock_units": 1059.3076923076924,
+        "lost_margin": 138245000.0,
+        "holding_cost": 2083552.0,
+        "total_cost": 140328552.0
+      },
+      {
+        "tau": 0.8,
+        "fill_rate": 0.7887360090072191,
+        "lost_share": 0.21126399099278098,
+        "weeks_with_lost_sales": 0.17837381916329284,
+        "avg_stock_value": 13932471.153846154,
+        "avg_stock_units": 1469.6346153846155,
+        "lost_margin": 100268500.0,
+        "holding_cost": 2897954.0,
+        "total_cost": 103166454.0
+      },
+      {
+        "tau": 0.85,
+        "fill_rate": 0.8271325915623551,
+        "lost_share": 0.17286740843764486,
+        "weeks_with_lost_sales": 0.1473178137651822,
+        "avg_stock_value": 16566730.76923077,
+        "avg_stock_units": 1745.0384615384614,
+        "lost_margin": 81979500.0,
+        "holding_cost": 3445880.0,
+        "total_cost": 85425380.0
+      },
+      {
+        "tau": 0.9,
+        "fill_rate": 0.8683936022253129,
+        "lost_share": 0.13160639777468708,
+        "weeks_with_lost_sales": 0.11366396761133603,
+        "avg_stock_value": 20495288.46153846,
+        "avg_stock_units": 2150.1153846153848,
+        "lost_margin": 62316500.0,
+        "holding_cost": 4263020.0,
+        "total_cost": 66579520.0
+      },
+      {
+        "tau": 0.95,
+        "fill_rate": 0.9157228955559971,
+        "lost_share": 0.08427710444400291,
+        "weeks_with_lost_sales": 0.0729757085020243,
+        "avg_stock_value": 27119432.692307692,
+        "avg_stock_units": 2854.153846153846,
+        "lost_margin": 39912500.0,
+        "holding_cost": 5640842.0,
+        "total_cost": 45553342.0
+      },
+      {
+        "tau": 0.98,
+        "fill_rate": 0.952472018014438,
+        "lost_share": 0.047527981985561955,
+        "weeks_with_lost_sales": 0.04092442645074224,
+        "avg_stock_value": 36262855.76923077,
+        "avg_stock_units": 3797.1153846153848,
+        "lost_margin": 22316000.0,
+        "holding_cost": 7542674.0,
+        "total_cost": 29858674.0
+      }
+    ]
+  },
+  "today": {
+    "cover": 1.7,
+    "fill_rate": 0.8859195973243261,
+    "lost_share": 0.11408040267567389,
+    "weeks_with_lost_sales": 0.0912280701754386,
+    "avg_stock_value": 27040971.153846152,
+    "avg_stock_units": 2834.153846153846,
+    "lost_margin": 53189000.0,
+    "holding_cost": 5624522.0,
+    "total_cost": 58813522.0
+  },
+  "same_stock": {
+    "forecast_lost_share": 0.08511004418843872,
+    "lost_units_saved": 3499.387542390111,
+    "margin_saved": 12959745.017472219
+  },
+  "same_fill": {
+    "stock_needed": 32402865.850102726,
+    "extra_stock_pct": 0.19828780060267648
+  },
+  "cost_optimal": {
+    "fill_rate": 0.9911417974700312,
+    "lost_share": 0.008858202529968872,
+    "weeks_with_lost_sales": 0.008164642375168691,
+    "avg_stock_value": 63302586.538461536,
+    "avg_stock_units": 6686.615384615385,
+    "lost_margin": 4335000.0,
+    "holding_cost": 13166938.0,
+    "total_cost": 17501938.0,
+    "tau_range": "0.989 to 0.994",
+    "saving_pct": 0.7024164272971103
+  },
+  "target_vs_achieved": {
+    "0.7": {
+      "censored": 0.7842105263157895,
+      "sales": 0.7541329284750338
+    },
+    "0.8": {
+      "censored": 0.8565114709851552,
+      "sales": 0.8216261808367071
+    },
+    "0.9": {
+      "censored": 0.9233468286099865,
+      "sales": 0.886336032388664
+    },
+    "0.95": {
+      "censored": 0.9602732793522267,
+      "sales": 0.9270242914979757
+    }
+  },
+  "best_current": {
+    "cover": 4.0,
+    "fill_rate": 0.9913570435128154,
+    "lost_share": 0.008642956487184581,
+    "weeks_with_lost_sales": 0.008417678812415655,
+    "avg_stock_value": 84522980.76923077,
+    "avg_stock_units": 9323.326923076924,
+    "lost_margin": 4546000.0,
+    "holding_cost": 17580780.0,
+    "total_cost": 22126780.0
+  }
+}

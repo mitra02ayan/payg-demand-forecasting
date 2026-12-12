@@ -1,4 +1,4 @@
-.PHONY: install simulate explore baselines models intervals lint test
+.PHONY: install simulate explore baselines models intervals decisions lint test
 
 install:
 	pip install -r requirements.txt
@@ -17,6 +17,9 @@ models:
 
 intervals:
 	python -m analysis.intervals
+
+decisions:
+	python -m analysis.decisions
 
 lint:
 	ruff check .
